@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records processed successfully,24 records processed successfully,PASS,evidence/validation/T01-normal-input.txt
+T02,Missing or empty input,Input rejected with an empty-file error,Input file is missing or empty.,PASS,evidence/validation/T02-empty-input.txt
+T03,Constraint violation,Invalid severity rejected,Invalid severity value.,PASS,evidence/validation/T03-invalid-severity.txt

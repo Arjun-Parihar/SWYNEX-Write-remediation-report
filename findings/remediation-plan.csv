@@ -1,0 +1,4 @@
+finding_id,priority,affected_events,remediation_action,retest_evidence
+F-001,High,"EVENT-0004; EVENT-0022","Review authorization records for high-severity events marked allow; verify whether each action was approved.","Approval records, access logs, and documented review outcome."
+F-002,High,"EVENT-0003; EVENT-0008; EVENT-0012; EVENT-0022","Review configuration-change records and verify change approvals, authorization, and audit history.","Change tickets, approval records, configuration audit logs, and retest results."
+F-003,Medium,"12 events marked review","Investigate events awaiting review and document the reason for each final decision.","Completed investigation records and updated review decisions."

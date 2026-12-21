@@ -1,0 +1,4 @@
+finding_id,retest_action,expected_result,evidence_to_collect
+F-001,Recheck authorization for each high-severity allow event,Every event has a verified approval or a documented exception,Access logs and approval records
+F-002,Recheck configuration-change history,Every change has an approved change record and matching audit entry,Change tickets and configuration audit logs
+F-003,Recheck all events marked review,Every event has a documented investigation outcome,Completed review records and final decisions
